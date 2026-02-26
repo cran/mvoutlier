@@ -1,4 +1,4 @@
-67fc0da2da00a5666dbbd4ddf4760742 *DESCRIPTION
+6d4bf93c87bf1b67f88338c31290fac1 *DESCRIPTION
 7b6c146a27e7cff7bd954da2099318dc *NAMESPACE
 5be2e15d57148f5f993ad22cae6762ee *R/aq.plot.R
 14ace74349904ed5c4acaec8a6353e63 *R/arw.R
@@ -54,7 +54,7 @@ e152db0908f3fc3a8daf4adb60000ef5 *man/moss.Rd
 3f01210e74b315b367528e02f89bf827 *man/mvoutlier.CoDa.Rd
 39b5ce88f8d44b046f48deb2f1e9f4bc *man/pbb.Rd
 3e375b74bdc3ace5113b2931b9459f4a *man/pcout.Rd
-9ba2fdbf13671457cc62d2312409c181 *man/pkb.Rd
+e3010d210130f9d73fb29fcd33f67ef4 *man/pkb.Rd
 d8b362033fdad50c1040928010946a53 *man/plot.mvoutlierCoDa.Rd
 e8e56898cf4fe9b3aca429bbc129bd55 *man/sign1.Rd
 d5069619f4630cac192cb56fb5ba65aa *man/sign2.Rd
